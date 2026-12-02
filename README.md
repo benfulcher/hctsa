@@ -19,7 +19,8 @@ It extracts thousands of time-series features from a collection of univariate ti
 
 __Feel free to [email me](mailto:ben.d.fulcher@gmail.com) for advice on applications__ of _hctsa_ :nerd_face:
 
-> :snake: **Python:** future development of the _hctsa_ feature library is planned to happen in [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa), a native Python implementation that reproduces the _hctsa_ v3.0.0 feature set.
+> :snake: **Python:** _hctsa_ now receives bug fixes only, and the feature library is developed in [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa).
+> _pyhctsa_ 2.0 is an independent implementation in native Python (`pip install pyhctsa`, no Matlab needed) that computes 6406 features: 6166 from the operations of _hctsa_ and 240 new ones.
 
 ## Installation and quick start :arrow_down:
 
